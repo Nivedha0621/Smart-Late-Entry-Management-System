@@ -2,10 +2,10 @@
 
 ### QR-Based Student Verification & Real-Time Faculty Attendance Approval
 
-\<p align="center">
-&#x20; \<strong>🏆 2nd Prize Winner – VEMOTAM'26\</strong>\<br/>
-&#x20; Build in 60 Minutes | Rapid Build Competition
-\</p>
+<p align="center">
+  <strong>🏆 2nd Prize Winner – VEMOTAM'26</strong><br/>
+  Build in 60 Minutes | Rapid Build Competition
+</p>
 
 ---
 
@@ -42,7 +42,7 @@ The key innovation is a connected approval workflow that ensures student entry r
 3. **Classroom Identification:** The system identifies the student's classroom and the faculty member currently handling the session.
 4. **Real-Time Request:** An attendance approval request is sent to the respective faculty member.
 5. **Faculty Authorization:** Faculty reviews the request and approves or rejects the student's attendance.
-6. **Status Synchronization:** The decision is updated in the system and communicated to gate security.
+6. **Status Synchronization:** The decision is updated in the system and communicated back to gate security.
 7. **Digital Recordkeeping:** The request and its final status are maintained for future reference.
 
 ## 🔄 System Workflow
@@ -74,21 +74,21 @@ flowchart TD
 
 ## 🏗️ Traditional vs Proposed System
 
-| Traditional System             | Proposed System             |
-| ------------------------------ | --------------------------- |
-| Manual student identification  | QR-based identification     |
-| Manual record lookup           | Centralized database        |
-| Phone calls to faculty         | Real-time digital requests  |
+| Traditional System | Proposed System |
+|---|---|
+| Manual student identification | QR-based identification |
+| Manual record lookup | Centralized database |
+| Phone calls to faculty | Real-time digital requests |
 | Manual attendance confirmation | Faculty-controlled approval |
-| Paper-based documentation      | Digital recordkeeping       |
+| Paper-based documentation | Digital recordkeeping |
 
 ## 🛠️ Technology Stack
 
-*Update this section with the technologies used in the actual implementation.*
+Update this section with the technologies used in the actual implementation.
 
-- **Frontend:** Add technology
-- **Backend:** Add technology
-- **Database:** Add technology
+- **Frontend:** Add your frontend technology
+- **Backend:** Add your backend technology
+- **Database:** Add your database
 - **QR Integration:** QR Code Scanning
 - **Communication:** Real-Time Request and Response
 
@@ -126,7 +126,8 @@ Use the appropriate development command for your project.
 
 ## 🏆 Achievement
 
-\<details> \<summary>\<strong>🥈 VEMOTAM'26 – 2nd Prize Winner\</strong>\</summary>
+<details>
+<summary><strong>🥈 VEMOTAM'26 – 2nd Prize Winner</strong></summary>
 
 **Competition:** Build in 60 Minutes – Rapid Build Competition
 
@@ -136,7 +137,7 @@ Use the appropriate development command for your project.
 
 Recognized for developing an innovative campus automation solution through rapid prototyping and teamwork.
 
-\</details>
+</details>
 
 ## 👥 Team Members
 
@@ -159,6 +160,6 @@ To transform traditional campus late-entry procedures into a smart, connected, a
 
 ---
 
-\<p align="center">
-&#x20; \*\*Built with innovation, collaboration, and a vision for smarter campuses.\*\* 🚀
-\</p>
+<p align="center">
+  <strong>Built with innovation, collaboration, and a vision for smarter campuses. 🚀</strong>
+</p>
